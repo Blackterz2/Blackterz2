@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://i.blogs.es/50a1c5/t4yxpvu/840_560.jpeg" alt="Luffy" width="300"/>
-</p>
+![Luffy](https://i.blogs.es/50a1c5/t4yxpvu/840_560.jpeg)
 
 # ¡Hola a todos! 👋 Soy Blackterz
 
