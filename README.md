@@ -1,26 +1,21 @@
-<p align="center">
-  <img src="https://i.blogs.es/50a1c5/t4yxpvu/840_560.jpeg" alt="Luffy Banner" width="700" />
-</p>
+<div align="center">
+  <img src="https://i.blogs.es/50a1c5/t4yxpvu/840_560.jpeg" alt="Luffy" width="100%" />
+  
+  <br/><br/>
 
-<h1 align="center">¡Hola a todos! 👋 Soy Blackterz</h1>
-
-<p align="center">
-  👨‍💻 Estudiante de <b>Ingeniería en Sistemas</b> | Desarrollo Web • Ciencia de Datos • Software
-</p>
-
----
-
-### 🚀 Sobre mí
-- 🎓 Cursando **Ingeniería en Sistemas**, enfocado en crear soluciones tecnológicas reales.
-- 💻 Interesado en el desarrollo full-stack, el análisis de datos y la arquitectura de software.
-- 🔄 En constante aprendizaje de **Git, GitHub** y metodologías de desarrollo.
-- ⚡ Dato curioso: *Siempre listo para una nueva aventura de código, al estilo del Rey de los Piratas.* 🏴‍☠️
+  <!-- Texto animado -->
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=%C2%A1Hola+a+todos!+Soy+Blackterz+%F0%9F%91%8B;Estudiante+de+Ingenier%C3%ADa+en+Sistemas;Desarrollo+Web+%7C+Ciencia+de+Datos" alt="Typing SVG" />
+  </a>
+</div>
 
 ---
 
-### 📊 Estadísticas de GitHub
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+```yaml
+usuario: Blackterz
+rol: Estudiante de Ingeniería en Sistemas
+intereses:
+  - Desarrollo Web
+  - Ciencia de Datos
+  - Desarrollo de Software
+estado_actual: "Aprendiendo y dominando la inteligencia Artificial🚀"
